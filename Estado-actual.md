@@ -1,5 +1,5 @@
 
-Actualmente, se el programa es capaz de procesar las tablas de ejemplo mediante el comando siguiente:
+Actualmente, el programa es capaz de procesar las tablas de ejemplo mediante el comando siguiente:
 
 
 `java -cp target/crminer-app-1.0-SNAPSHOT-jar-with-dependencies.jar org.sj.punidos.crminer.PDFTableToHTML [filename]`
@@ -16,3 +16,5 @@ res/test06.pdf
 ```
 
 El próximo objetivo será procesar con éxito el fichero `res/CEPI-1-1.pdf`
+
+Ir a [página principal de la Wiki](https://github.com/andrescg2sj/Courseminer/wiki)
