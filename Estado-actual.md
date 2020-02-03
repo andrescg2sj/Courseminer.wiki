@@ -15,6 +15,8 @@ res/test05.pdf
 res/test06.pdf
 ```
 
+Como resultado se generan un fichero `.htm` y otro `.svg` en el directorio `out/`.
+
 El próximo objetivo será procesar con éxito el fichero `res/CEPI-1-1.pdf`
 
 Ir a [página principal de la Wiki](https://github.com/andrescg2sj/Courseminer/wiki)
