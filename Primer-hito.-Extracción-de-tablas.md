@@ -1,4 +1,4 @@
-Ya es posible extraer tablas de los documentos de los CEPI utilizando `PDFTableToHTML`.
+Ya es posible extraer tablas del [documento de un CEPI](https://github.com/andrescg2sj/Courseminer/blob/master/res/CEPI-1-1.pdf) utilizando `PDFTableToHTML`.
 
 Se puede ejecutar el ejemplo con el siguiente comando:
 ```
