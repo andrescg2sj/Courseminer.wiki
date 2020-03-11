@@ -1,4 +1,4 @@
-Current version of PDFTableToHtml in Courseminer is working, at least for some files.
+Current version of PDFTableToHTML in Courseminer is working, at least for some files.
 
 One example is [this document](https://github.com/andrescg2sj/Courseminer/blob/master/res/CEPI-1-1.pdf).
 
