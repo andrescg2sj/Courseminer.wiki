@@ -1,0 +1,1 @@
+La versión actual de `PDFTableToHTML` en Courseminer está funcionando, al menos para cierto tipo de ficheros.
